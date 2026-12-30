@@ -24,3 +24,7 @@ Disallow: /
 
 User-agent: Applebot-Extended
 Disallow: /
+
+User-agent: *
+Disallow: /api/account
+# api: https://sam-maze-mrj3.myrelay.net/api/account?v=3
